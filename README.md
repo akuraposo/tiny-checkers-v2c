@@ -7,17 +7,17 @@
 The strongest checkers engine in 4 KB of Python — variant C: bitboard
 negamax, alpha-beta + transposition table + iterative deepening +
 killer/history ordering, quiescence through every forced capture chain,
-and an endgame-aware evaluation (man 100, king 200 rising toward 280 as
-pieces leave, advancement bonus up to 44 one step from crowning, king
-centralisation, PST doubled with 8 or fewer pieces, kings-only damped
-as drawish, trade taper for the side ahead). Fixed 12,000 nodes per
-move — no clock, no randomness, fully deterministic, so every trial
+and a house-aligned evaluation (man 100, king 130 rising gently to 154
+in the endgame, house PST, trade taper on material). Fixed 8,000 nodes
+per move — no clock, no randomness, fully deterministic, so every trial
 replays move for move. Single legal moves are played at once.
 
 Move generation is verified against the kit's official referee:
 0 mismatches on 20,261 fuzzed positions (random playouts + random soups).
 
-Local practice trial (kit env + official scorer): TBD.
+Local practice trial-0 (kit env + official scorer, 2 Dec 2026):
+Elo 1156 — 24 games, 2 won / 19 drawn / 3 lost, no timeouts;
+slowest move 1,273 ms, 287 s thinking of the 360 s clock.
 
 ## The lifecycle
 
